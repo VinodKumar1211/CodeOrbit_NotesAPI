@@ -1,0 +1,26 @@
+### Works with the VS Code "REST Client" extension. Postman steps are in the README.
+@base = http://localhost:3000
+
+### List notes
+GET {{base}}/api/notes
+
+### Search notes
+GET {{base}}/api/notes?q=milk
+
+### Create a note
+POST {{base}}/api/notes
+Content-Type: application/json
+
+{ "title": "Buy milk", "content": "2 litres" }
+
+### Get one note
+GET {{base}}/api/notes/1
+
+### Update a note
+PUT {{base}}/api/notes/1
+Content-Type: application/json
+
+{ "content": "3 litres" }
+
+### Delete a note
+DELETE {{base}}/api/notes/1
